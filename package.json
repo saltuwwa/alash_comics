@@ -1,0 +1,9 @@
+{
+  "name": "alash-awaken",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": "24.x" },
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": { "next": "16.3.4", "react": "19.2.6", "react-dom": "19.2.6", "gsap": "3.15.1", "three": "0.188.0" },
+  "devDependencies": { "@types/node": "22.19.19", "@types/react": "19.2.14", "@types/react-dom": "19.2.3", "@types/three": "0.188.0", "@tailwindcss/postcss": "4.2.1", "tailwindcss": "4.2.1", "typescript": "5.9.3" }
+}
