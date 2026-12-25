@@ -33,7 +33,7 @@ const promo={
   m5:"05 — The issue",editionTitle:"The first issue",editionText:"The complete debut is free to read in English and Kazakh. Take it with you as a PDF.",
   facts:[[16,"","full-color pages"],[2,"","languages"],[0,"₸","to read"]],
   feedbackTitle:"Tell us what stayed with you.",feedbackSub:"Your anonymous feedback shapes the next issue.",
-  footer:"An independent historical graphic novel.",top:"Back to top",
+  footer:"An independent historical graphic novel.",collab:"Collaboration",collabText:"For partnerships and collaboration, message us on Telegram",top:"Back to top",
   cursorRead:"Read",cursorDrag:"Drag",page:"Page",
  },
  kk:{
@@ -57,7 +57,7 @@ const promo={
   m5:"05 — Бөлім",editionTitle:"Алғашқы бөлім",editionText:"Алғашқы бөлім қазақша және ағылшынша тегін қолжетімді. PDF нұсқасын өзіңізбен ала кетіңіз.",
   facts:[[16,"","түрлі түсті бет"],[2,"","тіл"],[0,"₸","тегін оқу"]],
   feedbackTitle:"Сізге не ерекше әсер етті?",feedbackSub:"Анонимді пікіріңіз келесі бөлімді жетілдіруге көмектеседі.",
-  footer:"Тәуелсіз тарихи көркем комикс.",top:"Жоғарыға",
+  footer:"Тәуелсіз тарихи көркем комикс.",collab:"Ынтымақтастық",collabText:"Серіктестік пен бірлескен жобалар бойынша Telegram-ға жазыңыз",top:"Жоғарыға",
   cursorRead:"Оқу",cursorDrag:"Сүйреу",page:"Бет",
  }
 };
@@ -206,7 +206,7 @@ export function Landing({lang}:{lang:Lang}){
   <footer className="promo-footer">
    <div className="footer-top">
     <div className="footer-links"><a href={read}>{p.start}</a><a href={download(lang)} download>{p.download}</a><a href={en?"/kk":"/"}>{en?"Қазақша":"English"}</a><a href="#main" className="to-top">{p.top} ↑</a></div>
-    <div className="footer-legal"><h3>{t.rights}</h3><p>{t.legal}</p><p>{t.privacy}</p></div>
+    <div className="footer-legal"><div className="footer-collab"><h3>{p.collab}</h3><p>{p.collabText}: <a href="https://t.me/westunne" target="_blank" rel="noopener noreferrer">@westunne</a></p></div><h3>{t.rights}</h3><p>{t.legal}</p><p>{t.privacy}</p></div>
    </div>
    <p className="footer-word" aria-hidden="true">{[...(en?"ALASH!":"АЛАШ!")].map((c,i)=><span key={i}>{c}</span>)}</p>
    <p className="footer-tag">{p.footer}</p>

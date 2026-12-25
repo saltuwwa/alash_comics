@@ -244,6 +244,10 @@ html:has(.promo){scroll-behavior:auto}
 .footer-links{display:flex;flex-direction:column;gap:12px;font-size:16px;color:var(--paper)}
 .footer-links a{width:fit-content;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .45s var(--ease),color .3s}
 .footer-links a:hover{background-size:100% 1px;color:var(--gold)}
+.footer-collab{margin-bottom:28px;padding-bottom:24px;border-bottom:1px solid var(--line-d)}
+.footer-collab p{font-size:16px!important;color:var(--paper)}
+.footer-collab a{color:var(--gold);font-weight:600;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:color .3s}
+.footer-collab a:hover{color:var(--ember)}
 .footer-legal h3{color:var(--paper);font-size:14px;margin-bottom:10px}
 .footer-legal p{font-size:13px;line-height:1.6;margin-bottom:10px!important;max-width:760px}
 .footer-word{display:flex;justify-content:space-between;font-family:AlashDisplay,'Arial Narrow',sans-serif;font-size:clamp(90px,25.5vw,520px);line-height:.78;letter-spacing:-.04em;color:var(--paper);overflow:hidden;padding-top:.04em;user-select:none}
