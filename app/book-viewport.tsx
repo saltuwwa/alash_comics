@@ -33,7 +33,7 @@ export default function BookViewport({lang}:{lang:Lang}){
     renderer.domElement.setAttribute("aria-hidden","true");
     host.appendChild(renderer.domElement);
     cleanup=()=>{renderer.dispose();renderer.domElement.remove()};
-    const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(34,1,.1,100);
+    const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(26,1,.1,100);
     camera.position.set(0,0.08,5.8);camera.lookAt(0,0,0);
     scene.add(new THREE.HemisphereLight(0xfff2df,0x8799ba,2.15));
     const key=new THREE.DirectionalLight(0xffe4ba,2.1);key.position.set(-3,4,6);scene.add(key);
@@ -42,7 +42,7 @@ export default function BookViewport({lang}:{lang:Lang}){
     const root=new THREE.Group();scene.add(root);
     let textures:any[]=[],narrow=false,bookShift=0,scaledRef:any=null;
     const draw=()=>{if(!disposed)renderer.render(scene,camera)};
-    const resize=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);const ar=w/h;camera.aspect=ar;narrow=ar<1.05;camera.position.z=narrow?Math.max(5.1,4.75/ar):4.55;if(scaledRef)scaledRef.position.x=narrow?bookShift:0;camera.updateProjectionMatrix();draw()};
+    const resize=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);const ar=w/h;camera.aspect=ar;narrow=ar<1.05;camera.position.z=narrow?Math.max(7.0,6.5/ar):6.9;if(scaledRef)scaledRef.position.x=narrow?bookShift:0;camera.updateProjectionMatrix();draw()};
     const observer=new ResizeObserver(resize);observer.observe(host);resize();
     cleanup=()=>{observer.disconnect();renderer.dispose();renderer.domElement.remove()};
     const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;

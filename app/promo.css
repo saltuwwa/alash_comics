@@ -109,7 +109,7 @@ html:has(.promo){scroll-behavior:auto}
 
 /* Book (three.js) */
 .book-stage{position:relative;height:min(clamp(480px,58vw,700px),calc(100svh - var(--header) - 176px));width:100%;isolation:isolate;display:flex;align-items:center;justify-content:center}
-.book-gl{position:absolute;inset:0 0 36px;opacity:0;touch-action:pan-y;cursor:grab;z-index:2;transition:opacity 1s ease}
+.book-gl{position:absolute;inset:-8% -4% calc(36px - 8%);opacity:0;touch-action:pan-y;cursor:grab;z-index:2;transition:opacity 1s ease}
 .book-ready .book-gl{opacity:1}
 .book-gl.grabbing{cursor:grabbing}
 .book-gl canvas{width:100%;height:100%;display:block;filter:drop-shadow(0 30px 30px #0008)}
@@ -161,6 +161,8 @@ html:has(.promo){scroll-behavior:auto}
 .cast-role span{font-variant-numeric:tabular-nums;border:1px solid #e9b37166;padding:4px 8px;letter-spacing:.06em}
 .promo .cast-name{font-size:clamp(84px,11.5vw,210px);line-height:.85;margin:22px 0 26px;color:#f4e6c6}
 .cast-aisha .cast-name{color:#eaa58b}
+/* char masks: room for diacritics (Й, Ё) above the tight line box */
+.cast-name>*{padding-top:.22em!important;margin-top:-.22em!important;padding-bottom:.04em;margin-bottom:-.04em}
 .cast-copy h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(22px,2vw,34px);line-height:1.18;margin-bottom:14px}
 .cast-copy p{color:#c8c6bf;max-width:440px;font-size:clamp(16px,1.2vw,18px)}
 
@@ -294,6 +296,7 @@ html:has(.promo){scroll-behavior:auto}
  .promo-hero .hero-accent{font-size:1em}
  .hero-visual{order:2;width:calc(100% + 2*var(--shell));margin:2px calc(-1*var(--shell)) 0}
  .book-stage{height:min(122vw,70svh)}
+ .book-gl{left:0;right:0}
  .book-halo{width:96%;top:47%}
  .book-floor{bottom:22px}
  .promo-hero .hero-lead{order:3;margin-top:4px;max-width:340px}
@@ -319,3 +322,6 @@ html:has(.promo){scroll-behavior:auto}
  .promo *{transition-duration:.01ms!important}
  .preloader{display:none}
 }
+
+/* never let decorative bleed widen the page */
+html,body{overflow-x:clip}
