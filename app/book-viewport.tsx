@@ -133,13 +133,13 @@ export default function BookViewport({lang}:{lang:Lang}){
   })();
   return()=>{disposed=true;cleanup()};
  },[lang]);
- const label=en?"Three-dimensional model of issue one, slowly turning. Drag to spin it.":"Бірінші бөлімнің айналып тұрған үшөлшемді үлгісі. Бұру үшін сүйреңіз.";
+ const label=en?"Three-dimensional model of issue one, slowly turning. Drag to spin it.":"Бірінші бөлімнің айналып тұрған 3D мұқабасы. Тартып айналдыруға болады.";
  return <div className={"book-stage "+(ready?"book-ready":"")} role="img" aria-label={label}>
    <div className="book-halo" aria-hidden="true"/>
    <div className="book-fallback" aria-hidden={ready}><img src={image(lang,1)} alt={en?"ALASH: AWAKEN! comic cover":"АЛАШ: ОЯН! комиксінің мұқабасы"} fetchPriority="high"/></div>
    <div className="book-gl" ref={mount} aria-hidden="true"/>
    <div className="book-floor" aria-hidden="true"/>
-   {ready&&<p className={"book-hint"+(touched?" is-hidden":"")} aria-hidden="true"><span className="hint-orbit"/>{en?"Drag to spin":"Бұру үшін сүйреңіз"}</p>}
-   {failed&&<span className="book-status">{en?"Cover preview · 3D unavailable":"Мұқаба · 3D қолжетімсіз"}</span>}
+   {ready&&<p className={"book-hint"+(touched?" is-hidden":"")} aria-hidden="true"><span className="hint-orbit"/>{en?"Drag to spin":"Тартып айналдырыңыз"}</p>}
+   {failed&&<span className="book-status">{en?"Cover preview · 3D unavailable":"Мұқаба · 3D ашылмады"}</span>}
  </div>
 }
