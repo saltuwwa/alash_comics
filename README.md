@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/comic/en/01.webp" alt="ALASH: AWAKEN! — issue one cover" width="320" />
+<img src="public/comic/en/01.webp" alt="ALASH: AWAKEN! — chapter one cover" width="320" />
 
 # ALASH: AWAKEN!
 ### АЛАШ: ОЯН!
@@ -9,11 +9,11 @@
 *Бір хат бәрін өзгерте алады.*
 
 A bilingual historical graphic novel set in Orenburg, 1917,<br/>
-and the site that lets you hold issue one in your hands, spin it and read it.
+and the site that lets you hold chapter one in your hands, spin it and read it.
 
 <br/>
 
-[![Read online](https://img.shields.io/badge/Read%20issue%20one-b5332b?style=for-the-badge&logoColor=white)](https://alash-awaken.saltanattugayeva.chatgpt.site)
+[![Read online](https://img.shields.io/badge/Read%20chapter%20one-b5332b?style=for-the-badge&logoColor=white)](https://alash-awaken.saltanattugayeva.chatgpt.site)
 [![English](https://img.shields.io/badge/EN-16%20pages-f3ebdb?style=for-the-badge&labelColor=11151a)](public/downloads/ALASH_AWAKEN_01_Release_EN.pdf)
 [![Қазақша](https://img.shields.io/badge/ҚАЗ-16%20бет-f3ebdb?style=for-the-badge&labelColor=11151a)](public/downloads/ALASH_OYAN_01_Release_KK.pdf)
 
@@ -63,7 +63,7 @@ and the site that lets you hold issue one in your hands, spin it and read it.
 | | |
 |---|---|
 | **1900 → 1917** | A short intro counts the years up to 1917 while a wax seal draws itself, then lifts like a curtain. It plays once per session and never for readers who prefer reduced motion. |
-| **A book that turns itself** | Issue one is a real 3D model (`issue-one.glb`) with both covers printed onto it. It spins on its own and **slows down on the front cover**. Drag it and it keeps your throw, then eases back to its own pace. The sealed letter drifts beside it on its own orbit. |
+| **A book that turns itself** | Chapter one is a real 3D model (`issue-one.glb`) with both covers printed onto it. It spins on its own and **slows down on the front cover**. Drag it and it keeps your throw, then eases back to its own pace. The sealed letter drifts beside it on its own orbit. |
 | **Snow over Orenburg** | Three depth layers of canvas snow. The near flakes drift with the cursor, like wind. |
 | **Words that light up** | The opening paragraph is pinned while you scroll and each word lights up in turn, then the street widens from a letterbox to full width. |
 | **Two cards, stacked** | Ayan and Aisha each get a full-screen card. The second slides over the first, which shrinks back into the dark. |

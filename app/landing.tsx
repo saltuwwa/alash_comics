@@ -14,25 +14,25 @@ const PAGES=[3,4,6,7,9,10,12,15];
 const promo={
  en:{
   nav:[["story","Story"],["characters","Characters"],["pages","Pages"],["history","History"]],
-  overline:"Historical graphic novel · Issue 01",heroA:"ALASH",heroB:"AWAKEN!",
+  overline:"Historical graphic novel · Chapter 01",heroA:"ALASH",heroB:"AWAKEN!",
   line:"One letter could change everything.",intro:"Orenburg, 1917. Two teenagers refuse a future without school.",
-  start:"Read issue one",download:"Download PDF",scroll:"Scroll to begin",
+  start:"Read chapter one",download:"Download PDF",scroll:"Scroll to begin",
   loader:"Orenburg",
   ticker:["Orenburg","November 1917","Qazaq newspaper","Alash","A letter through the winter","Education for every child"],
   m1:"01 — The world",
   manifesto:"A village school closes. A boy carries a letter through the winter. In a printing house in Orenburg, a newspaper is about to promise a whole nation the right to learn.",
   m2:"02 — The two",
   chars:[
-   {id:"ayan",name:"AYAN",role:"The messenger",line:"A letter that must reach its destination.",text:"When his school closes, Ayan sets out for Orenburg. The fate of one village becomes part of something much larger.",img:"/art/ayan-original.webp",alt:"Ayan with the sealed letter"},
-   {id:"aisha",name:"AISHA",role:"The teacher",line:"A promise she refuses to break.",text:"While Ayan travels, Aisha takes the classroom into her own hands. She will not let the children's future disappear.",img:"page13",alt:"Aisha speaks to the children"},
+   {id:"ayan",name:"AYAN",role:"The messenger",line:"This letter has to get through.",text:"When his school closes, Ayan sets out for Orenburg. One village's fate becomes part of a nation's story.",img:"/art/ayan-original.webp",alt:"Ayan with the sealed letter"},
+   {id:"aisha",name:"AISHA",role:"The teacher",line:"A promise she refuses to break.",text:"While Ayan is on the road, Aisha keeps the lessons going. She won't let the children lose their future.",img:"page13",alt:"Aisha speaks to the children"},
   ],
-  m3:"03 — The pages",pagesTitle:"Between the panels",pagesSub:"Eight pages from the full-color debut.",pagesHint:"Keep scrolling to turn them →",pagesSwipe:"Swipe to turn them →",pagesAll:"Read all 16 pages",pagesEnd:"The rest of the story is one click away.",
+  m3:"03 — The pages",pagesTitle:"Between the panels",pagesSub:"Eight pages from the full-color debut.",pagesHint:"Keep scrolling to turn them →",pagesSwipe:"Swipe to turn them →",pagesAll:"Read all 16 pages",pagesEnd:"The rest of the story is waiting.",
   m4:"04 — The history",historyTitle:"The history behind the fiction",
-  timeline:[["November 1917","The draft programme of the Alash party is published in the Qazaq newspaper in Orenburg. Equal rights and education are among its principles."],["December 1917","The Second All-Kazakh Congress meets in Orenburg."]],
+  timeline:[["November 1917","In Orenburg, the newspaper Qazaq publishes the draft program of the Alash Party. Equal rights and education are among its core principles."],["December 1917","The Second All-Kazakh Congress meets in Orenburg."]],
   sources:"Historical sources",src1:"The Alash Party platform (1917)",src2:"Qazaq newspaper",
-  m5:"05 — The issue",editionTitle:"The first issue",editionText:"The complete debut is free to read in English and Kazakh. Take it with you as a PDF.",
+  m5:"05 — The chapter",editionTitle:"The first chapter",editionText:"The complete debut is free to read in English and Kazakh. Take it with you as a PDF.",
   facts:[[16,"","full-color pages"],[2,"","languages"],[0,"₸","to read"]],
-  feedbackTitle:"Tell us what stayed with you.",feedbackSub:"Your anonymous feedback shapes the next issue.",
+  feedbackTitle:"Tell us what stayed with you.",feedbackSub:"Your anonymous feedback shapes the next chapter.",
   footer:"An independent historical graphic novel.",collab:"Collaboration",collabText:"For partnerships and collaboration, message us on Telegram",top:"Back to top",
   cursorRead:"Read",cursorDrag:"Drag",page:"Page",
  },
@@ -185,7 +185,7 @@ export function Landing({lang}:{lang:Lang}){
    {/* EDITION */}
    <section className="edition">
     <div className="edition-inner">
-     <a href={read} className="edition-cover" data-tilt="10" data-cursor="read"><img src={image(lang,1)} alt={en?"Issue one cover":"Бірінші бөлімнің мұқабасы"} loading="lazy"/></a>
+     <a href={read} className="edition-cover" data-tilt="10" data-cursor="read"><img src={image(lang,1)} alt={en?"Chapter one cover":"Бірінші бөлімнің мұқабасы"} loading="lazy"/></a>
      <div className="edition-copy">
       <p className="section-index">{p.m5}</p>
       <h2 className="split-lines">{p.editionTitle}</h2>

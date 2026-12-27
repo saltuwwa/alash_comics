@@ -4,7 +4,7 @@ import type {Lang} from "./content";
 const image=(lang:Lang,n:number)=>"/comic/"+lang+"/"+String(n).padStart(2,"0")+".webp?v=2";
 
 /*
- Self-spinning issue one.
+ Self-spinning chapter one.
  - The book (BOOK_RIG) turns on its own axis. Speed is not constant: it lingers
    on the front cover and hurries past the back, so the cover is what people see.
  - The letter (LETTER_RIG) drifts on its own slow orbit beside the book.
@@ -133,7 +133,7 @@ export default function BookViewport({lang}:{lang:Lang}){
   })();
   return()=>{disposed=true;cleanup()};
  },[lang]);
- const label=en?"Three-dimensional model of issue one, slowly turning. Drag to spin it.":"Бірінші бөлімнің айналып тұрған 3D мұқабасы. Тартып айналдыруға болады.";
+ const label=en?"Three-dimensional model of chapter one, slowly turning. Drag to spin it.":"Бірінші бөлімнің айналып тұрған 3D мұқабасы. Тартып айналдыруға болады.";
  return <div className={"book-stage "+(ready?"book-ready":"")} role="img" aria-label={label}>
    <div className="book-halo" aria-hidden="true"/>
    <div className="book-fallback" aria-hidden={ready}><img src={image(lang,1)} alt={en?"ALASH: AWAKEN! comic cover":"АЛАШ: ОЯН! комиксінің мұқабасы"} fetchPriority="high"/></div>
